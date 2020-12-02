@@ -1,0 +1,1 @@
+[The Science of Learning: Only Tried to Refresh (Fight the Panic-Pedagogic in Midst of COVID-19 Satan) 3 Pages Posted: 1 Dec 2020](https://dx.doi.org/10.2139/ssrn.3739220)Welcome to the The-Science-of-Learning-Only-Tried-to-Refresh-Fight-the-Panic-Pedagogic-in-Midst-of-COVID-19-Satan wiki!
